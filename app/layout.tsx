@@ -8,11 +8,10 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--f-mono" });
 
 export const metadata: Metadata = {
   title: "Ahmad Sidiq | Software Engineer",
-  description:
-    "Portfolio of Ahmad Sidiq, Software Engineer focused on full-stack development and software engineering.",
-  keywords: ["Ahmad Sidiq", "Software Engineer", "Full-Stack Developer", "Next.js", "Web Development"],
+  description: "Portfolio of Ahmad Sidiq, Software Engineer focused on full-stack development.",
+  keywords: ["Ahmad Sidiq", "Full-Stack Developer", "Next.js", "Web Development"],
   openGraph: {
-    title: "Ahmad Sidiq | Software Engineer",
+    title: "Ahmad-Sidiq",
     description: "Projects, technical skills, and experience.",
     type: "website",
   },
