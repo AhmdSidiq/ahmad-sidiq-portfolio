@@ -7,7 +7,7 @@ const sans = DM_Sans({ subsets: ["latin"], variable: "--f-sans" });
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--f-mono" });
 
 export const metadata: Metadata = {
-  title: "Ahmad Sidiq | Software Engineer",
+  title: "Ahmad Sidiq",
   description: "Portfolio of Ahmad Sidiq, Software Engineer focused on full-stack development.",
   keywords: ["Ahmad Sidiq", "Full-Stack Developer", "Next.js", "Web Development"],
 
