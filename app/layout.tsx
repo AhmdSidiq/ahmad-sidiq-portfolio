@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   keywords: ["Ahmad Sidiq", "Full-Stack Developer", "Next.js", "Web Development"],
 
   icons: {
-    icon: "public/images/profile.jpg",
+    icon: "/images/profile.jpg",
   },
 
   openGraph: {
