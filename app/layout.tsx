@@ -10,6 +10,11 @@ export const metadata: Metadata = {
   title: "Ahmad Sidiq | Software Engineer",
   description: "Portfolio of Ahmad Sidiq, Software Engineer focused on full-stack development.",
   keywords: ["Ahmad Sidiq", "Full-Stack Developer", "Next.js", "Web Development"],
+
+  icons: {
+    icon: "/images/profile.jpg",
+  },
+
   openGraph: {
     title: "Ahmad-Sidiq",
     description: "Projects, technical skills, and experience.",
