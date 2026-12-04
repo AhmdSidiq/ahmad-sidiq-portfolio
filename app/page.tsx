@@ -111,17 +111,6 @@ export default function Home() {
               <Hl>C#</Hl>, <Hl>PHP</Hl>, <Hl>ASP.NET MVC</Hl>, and <Hl>Laravel</Hl>. Interested in developing reliable,
               scalable software solutions and solving real-world technical challenges.
             </p>
-            <dl className="mt-10 grid grid-cols-3 gap-6 border-t border-line pt-8">
-              {[
-                [String(p.projects.length), "projects shipped"],
-                ["9 months", "industry internship"],
-              ].map(([v, l]) => (
-                <div key={l}>
-                  <dt className="font-display text-3xl font-semibold">{v}</dt>
-                  <dd className="mt-1 text-sm text-muted">{l}</dd>
-                </div>
-              ))}
-            </dl>
           </div>
         </div>
       </section>
@@ -153,15 +142,28 @@ export default function Home() {
               title: p.experience.role,
               org: p.experience.company,
               extra: p.experience.department,
+              logo: p.experience.logo,
             },
             {
               when: p.education.period,
               title: p.education.degree,
               org: p.education.university,
+              logo: p.education.logo,
             },
           ].map((x) => (
             <div key={x.title} className="rounded-2xl border border-line bg-card p-8">
-              <p className="font-mono text-sm text-accent">{x.when}</p>
+              <div className="flex items-start justify-between gap-4">
+                <p className="font-mono text-sm text-accent">{x.when}</p>
+                <div className="grid h-14 w-24 shrink-0 place-items-center rounded-xl bg-white ring-1 ring-line">
+                  <Image
+                    src={x.logo}
+                    alt={`${x.org} logo`}
+                    width={80}
+                    height={40}
+                    className="h-10 w-20 object-contain"
+                  />
+                </div>
+              </div>
               <h3 className="mt-4 font-display text-2xl font-semibold">{x.title}</h3>
               <p className="mt-2 text-muted">{x.org}</p>
               <p className="mt-1 text-sm text-muted">{x.extra}</p>

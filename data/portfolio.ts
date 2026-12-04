@@ -24,6 +24,11 @@ export const portfolio = {
         "Developed an internal web application to manage tool-transfer requests, approval workflows, and transfer status tracking, supporting operational processes at PT Mattel Indonesia.",
       technologies: ["C#", "ASP.NET MVC", "SQL Server", "JavaScript", "REST API"],
       year: "2025–2026",
+      images: [
+        "/images/projects/tool-transfer/1.png",
+        "/images/projects/tool-transfer/2.png",
+        "/images/projects/tool-transfer/3.png",
+      ],
     },
     {
       title: "Purchase Parts Management System",
@@ -32,6 +37,7 @@ export const portfolio = {
         "Developed a web application for managing purchase-part requests, including data validation, approval workflows, and request tracking to support internal procurement processes at PT Mattel Indonesia.",
       technologies: ["C#", "ASP.NET MVC", "SQL Server", "JavaScript", "REST API"],
       year: "2025–2026",
+      images: ["/images/projects/purchase-parts/1.png", "/images/projects/purchase-parts/2.png"],
     },
     {
       title: "OEE SSC Digital Printing",
@@ -40,6 +46,17 @@ export const portfolio = {
         "Implemented production data visualization and machine-performance monitoring features to support operational efficiency monitoring in the digital printing production environment at PT Mattel Indonesia.",
       technologies: ["C#", "ASP.NET MVC", "SQL Server", "JavaScript", "REST API"],
       year: "2025–2026",
+      images: ["/images/projects/oee-ssc/1.png", "/images/projects/oee-ssc/2.png"],
+    },
+
+    {
+      title: "Sustainable Declaration System",
+      category: "Enterprise Web Application",
+      description:
+        "Developed a CRUD application that turns a single SKU entry into automated sustainability calculations, with material-based results, totals, and an editable SKU register that recalculates all related values at PT Mattel Indonesia.",
+      technologies: ["C#", "ASP.NET MVC", "SQL Server", "JavaScript", "REST API"],
+      year: "2025–2026",
+      images: ["/images/projects/sustainable-declaration/1.png", "/images/projects/sustainable-declaration/2.png"],
     },
 
     {
@@ -84,11 +101,13 @@ export const portfolio = {
     company: "PT Mattel Indonesia",
     department: "Product Development",
     period: "August 2025 – April 2026",
+    logo: "/images/mattel.png",
   },
 
   education: {
-    degree: "Bachelor of Information Technology",
+    degree: "Bachelor of Informatics",
     university: "President University",
     period: "2023 – 2026",
+    logo: "/images/President_University.jpg",
   },
 };
